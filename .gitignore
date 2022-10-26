@@ -1,0 +1,5 @@
+.aptos
+build
+.DS_STORE
+config.bat
+node_modules
